@@ -15,3 +15,6 @@
 * **Respaldo previo:**
 ```bash
 cp /etc/ssh/sshd_config /root/backups_interciclo/sshd_config.$(date +%F_%H%M)
+```
+
+<img width="940" height="368" alt="image" src="https://github.com/user-attachments/assets/b70b07a2-0a3f-4877-b042-21316a48d241" />
