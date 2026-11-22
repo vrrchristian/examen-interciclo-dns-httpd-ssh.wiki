@@ -20,4 +20,4 @@ ping -c 10 8.8.8.8
 mkdir -p /root/backups_interciclo
 ```
 
-<img width="495" height="280" alt="image" src="https://github.com/user-attachments/assets/9160360e-e558-42b0-a697-ac3f2f301aa5" />
+<img width="875" height="1145" alt="image" src="https://github.com/user-attachments/assets/3367e0c0-2a61-422f-bfea-04a07c454fec" />
