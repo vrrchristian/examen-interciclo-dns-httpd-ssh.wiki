@@ -20,3 +20,6 @@ if [ -f /usr/share/httpd/noindex/index.html ]; then
 fi
 systemctl enable --now httpd
 systemctl status httpd --no-pager
+```
+
+<img width="940" height="344" alt="image" src="https://github.com/user-attachments/assets/93ad185a-843a-4123-8fe4-26fc410c6422" />
