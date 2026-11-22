@@ -15,3 +15,6 @@
 * **Respaldo previo:**
 ```bash
 cp /etc/named.conf /root/backups_interciclo/named.conf.$(date +%F_%H%M)
+```
+
+<img width="566" height="477" alt="image" src="https://github.com/user-attachments/assets/17896ea6-8b80-4a51-a93e-654c2bc5346b" />
